@@ -5,7 +5,7 @@ window.SITE_DATA = {
     parent: "Pilsner Vertriebs GmbH",
     location: "Deggendorf",
     address: "Detterstraße 38, 94469 Deggendorf",
-    phone: "+49 991 40227560",
+    phone: "+49 991 29093491",
     email: "info@solar-energie-partner.de",
     founded: 2022,
     rating: 4.9,
